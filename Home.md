@@ -1,4 +1,4 @@
 ## bonjour, voici les fichier du tp 7 et 9.
 
 ### TP7:
-classe fraction --> 
+classe fraction --> [fraction.py](https://github.com/BlacF0X/corentin_mertens-DEV-II/blob/main/fraction.py). Video --> 
