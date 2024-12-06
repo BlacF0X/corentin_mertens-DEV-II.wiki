@@ -10,4 +10,4 @@ Video --> https://youtu.be/iTFc5oul9Tg
 ### TP9:
 classe test --> [test.py](https://github.com/BlacF0X/corentin_mertens-DEV-II/blob/main/test.py)
 
-video --> 
+video --> https://youtu.be/f0jFeJdqs10
