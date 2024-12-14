@@ -11,3 +11,6 @@ Video --> https://youtu.be/iTFc5oul9Tg
 classe test --> [test.py](https://github.com/BlacF0X/corentin_mertens-DEV-II/blob/main/test.py)
 
 video --> https://youtu.be/f0jFeJdqs10
+
+### Resultat des test:
+
